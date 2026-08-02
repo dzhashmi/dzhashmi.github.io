@@ -1295,52 +1295,6 @@ export default function DaniyalPortfolio() {
               )}
             </motion.div>
           )}
-
-          {activeTab === 'reflection' && (
-            <motion.div 
-              key="reflection" 
-              initial="initial" animate="in" exit="out" variants={pageVariants} transition={pageTransition} 
-              className="max-w-5xl mx-auto py-12"
-            >
-               <div className="text-center mb-16">
-                  <h2 className="text-4xl font-black text-slate-900">Personal Reflection</h2>
-                  <div className="h-1 w-20 bg-emerald-500 mx-auto mt-4 rounded-full"></div>
-               </div>
-
-               <div className="space-y-12">
-                  {reflectionContent.map((item, i) => (
-                    <motion.div 
-                      key={i}
-                      initial={{ opacity: 0, y: 40 }}
-                      whileInView={{ opacity: 1, y: 0 }}
-                      viewport={{ once: true, margin: "-100px" }}
-                      transition={{ duration: 0.6, delay: i * 0.1 }}
-                      className="group relative bg-white rounded-[2.5rem] p-8 md:p-12 border border-slate-200 shadow-sm hover:shadow-xl hover:border-emerald-300 transition-all duration-500 overflow-hidden"
-                    >
-                      <div className="absolute -right-6 -top-6 text-[12rem] font-black text-slate-50 group-hover:text-emerald-50/50 transition-colors pointer-events-none select-none z-0">
-                        0{i + 1}
-                      </div>
-
-                      <div className="relative z-10 flex flex-col md:flex-row gap-8 md:gap-12 items-start">
-                        <div className="shrink-0">
-                           <div className="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center shadow-inner group-hover:scale-110 transition-transform duration-500">
-                              {item.icon}
-                           </div>
-                        </div>
-                        <div className="flex-1">
-                           <h3 className="text-2xl md:text-3xl font-bold text-slate-900 mb-6 group-hover:text-emerald-700 transition-colors">
-                             {item.title}
-                           </h3>
-                           <div className="prose prose-lg text-slate-600 leading-relaxed">
-                             {item.content}
-                           </div>
-                        </div>
-                      </div>
-                    </motion.div>
-                  ))}
-               </div>
-            </motion.div>
-          )}
         </AnimatePresence>
       </motion.main>
 
