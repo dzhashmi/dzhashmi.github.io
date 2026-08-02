@@ -407,50 +407,6 @@ const timelineEvents = [
 ];
 
 // --- Data: Expanded Reflection (REVAMPED) ---
-const reflectionContent = [
-  {
-    title: "Engineering Design Process",
-    icon: <PenTool size={32} />,
-    content: (
-      <>
-        I learned that the engineering design process is a non-linear process that requires a lot of iteration and good teamwork to be successful in solving an open ended, real life problem. In APSC 169 design labs, we first initially selected the 'Pipe Vehicle' concept because it was versatile and innovative. However, during virtual prototyping, we realized the motors required to move it lacked sufficient torque, did not exist, or function in the way we were hoping for them. We had to step back and pivot to the 'Pipe Endoscope'. This taught me that failure in a prototype is actually a critical success in the process, as it generates the data needed to refine the final solution towards feasibility.
-      </>
-    )
-  },
-  {
-    title: "Attributes of an Engineer",
-    icon: <User size={32} />,
-    content: (
-      <>
-        During my time working on this project I learned that there are many important attributes that an engineer should have:
-        <ul className="list-disc pl-5 space-y-2 mt-4 text-base">
-          <li><strong>Problem-Solving and Critical Thinking:</strong> The ability to analyze complex, real world, open-ended problems, break them down into manageable parts, and develop innovative solutions is fundamental. My experience with the 'Pipe Vehicle' failure showed the need for screening and scoring initial designs when faced with new challenges.</li>
-          <li><strong>Adaptability and Iteration:</strong> Since the design process is non-linear, engineers must be flexible. Real-world constraints often require major changes, requiring the engineer to quickly iterate and learn from failures.</li>
-          <li><strong>Effective Communication and Teamwork:</strong> Engineering projects are rarely a one person job. Success relies heavily on clear communication, active listening, conflict resolution, and collaborating effectively within a diverse team.</li>
-          <li><strong>Ethical Responsibility:</strong> An engineer must always consider the impact of their work on the public, the environment, and society. This involves upholding engineering ethics, prioritizing safety, and designing sustainable solutions.</li>
-        </ul>
-      </>
-    )
-  },
-  {
-    title: "Role in Society",
-    icon: <Network size={32} />,
-    content: (
-      <>
-        My experience on this project significantly deepened my understanding of the professional engineer's role. Working on the Lead Service Line detection system showed me that engineers solve critical societal issues. We had to navigate bylaws, environmental impacts, and health risks, and the needs of various stakeholders of various degrees. I also realized that the quality of work an engineer produces has a significant impact on people’s lives. An engineer's responsibility extends beyond just making things, it includes the safety, sustainability, and ethics, morals, and integrity of the solutions we introduce into society to solve real world problems.
-      </>
-    )
-  },
-  {
-    title: "Strengths & Growth",
-    icon: <Lightbulb size={32} />,
-    content: (
-      <>
-        I bring strong strengths in CAD visualization and technical sketching, which allowed our team to rapidly prototype ideas virtually before building them physically. I acted as an 'Optimizer', refining our designs for efficiency, and making sure our group dynamics were always at the performing stage. However, I identified a need for growth in practical electronics and physical prototyping. Even though I may be skillful in these areas, there is always room for improvement. I plan on improving and building upon my knowledge in these skills throughout my university experience. I plan on becoming an active member in some of the clubs, and even plan on starting my own club with my peers in Bionics, to be able to learn something new, implement my academic knowledge, and grow.
-      </>
-    )
-  }
-];
 
 // --- COMPONENTS ---
 
@@ -1193,7 +1149,7 @@ export default function DaniyalPortfolio() {
           </motion.button>
 
           <div className="hidden md:flex gap-1 bg-slate-100/80 p-1 rounded-full border border-slate-200/50 backdrop-blur-md">
-            {['home', 'about', 'project', 'reflection'].map((tab) => (
+            {['home', 'about', 'project'].map((tab) => (
               <MagneticButton
                 key={tab}
                 onClick={() => setActiveTab(tab)}
