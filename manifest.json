@@ -1,0 +1,19 @@
+{
+  "name": "Daniyal Hashmi — Engineering Portfolio",
+  "short_name": "Daniyal Hashmi",
+  "description": "Mechanical Engineering student specializing in Mechatronics at UBC. Design, prototyping, and engineering leadership.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#059669",
+  "orientation": "any",
+  "categories": ["portfolio", "engineering", "education"],
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

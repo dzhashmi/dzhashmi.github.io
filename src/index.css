@@ -1,8 +1,0 @@
-/* stylelint-disable at-rule-no-unknown */
-/* Tailwind CSS directives are handled by PostCSS/Tailwind, ignore unknown at-rule lints */
-
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-/* stylelint-enable at-rule-no-unknown */
